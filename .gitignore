@@ -3,6 +3,7 @@
 
 # 2. 폴더 안으로는 들어갈 수 있게
 !*/
+build/
 
 # 3. 올릴 파일만 허용
 !.gitignore
@@ -13,3 +14,4 @@
 !Makefile
 !*.md
 !**/.vscode/**
+!*.txt
